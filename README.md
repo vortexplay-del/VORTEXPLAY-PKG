@@ -20,7 +20,3 @@ Current release candidate: RC13 (Setup v3). Windows x64 and a compatible .NET Fr
 - Responsive Redline layout
 
 Use only packages you are authorized to manage. No game files or proprietary source code are distributed here.
-
-## VORTEX PLAY
-
-[Website](https://vortexplay.ir) · [Telegram](https://t.me/vortexplay3) · [Instagram](https://www.instagram.com/vortex___play/)
